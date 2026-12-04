@@ -37,7 +37,7 @@ Our focus is on building reliable software, creating meaningful user experiences
 
 > We are what we repeatedly do. Excellence, then, is not an act, but a habit.
 
-We believe excellence is built through consistent effort, discipline, attention to detail, continuous learning, and a commitment to improvement.
+This vision represents our belief that excellence is built through consistency, discipline, dedication, and continuous improvement.
 
 ## Our Mission
 
