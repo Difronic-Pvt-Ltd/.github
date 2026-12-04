@@ -13,17 +13,17 @@
 </p>
 
 <p align="center">
-  <a href="https://difronic.com">Website</a>
+  <a href="https://difronic.com">WEBSITE</a>
   &nbsp; · &nbsp;
-  <a href="mailto:difronic.developers@gmail.com">Contact Us</a>
+  <a href="mailto:difronic.developers@gmail.com">CONTACT</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/Difronic-Pvt-Ltd">GitHub</a>
+  <a href="https://github.com/Difronic-Pvt-Ltd">GITHUB</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software-Development-5147D9?style=flat-square" alt="Software Development" />
-  <img src="https://img.shields.io/badge/Market-Sri_Lanka_%26_Global-5147D9?style=flat-square" alt="Sri Lanka and International Markets" />
-  <img src="https://img.shields.io/badge/Focus-Engineering_Excellence-5147D9?style=flat-square" alt="Engineering Excellence" />
+  <img src="https://img.shields.io/badge/SOFTWARE-DEVELOPMENT-5147D9?style=for-the-badge" alt="Software Development" />
+  <img src="https://img.shields.io/badge/MARKET-GLOBAL-5147D9?style=for-the-badge" alt="International Markets" />
+  <img src="https://img.shields.io/badge/FOCUS-EXCELLENCE-5147D9?style=for-the-badge" alt="Engineering Excellence" />
 </p>
 
 About Difronic
@@ -36,190 +36,71 @@ Our focus is on building reliable software, creating meaningful user experiences
 
 Company Overview
 
-<table>
-  <tr>
-    <td width="35%"><strong>Company Name</strong></td>
-    <td>Difronic Pvt Ltd</td>
-  </tr>
-  <tr>
-    <td><strong>Business Model</strong></td>
-    <td>Software Development Services</td>
-  </tr>
-  <tr>
-    <td><strong>Target Markets</strong></td>
-    <td>Sri Lanka &amp; International Markets</td>
-  </tr>
-  <tr>
-    <td><strong>Website</strong></td>
-    <td><a href="https://difronic.com">difronic.com</a></td>
-  </tr>
-  <tr>
-    <td><strong>Email</strong></td>
-    <td><a href="mailto:difronic.developers@gmail.com">difronic.developers@gmail.com</a></td>
-  </tr>
-  <tr>
-    <td><strong>GitHub</strong></td>
-    <td><a href="https://github.com/Difronic-Pvt-Ltd">Difronic-Pvt-Ltd</a></td>
-  </tr>
-</table>
+Company Information
+
+Details
+
+Company Name
+
+Difronic Pvt Ltd
+
+Business Model
+
+Software Development Services
+
+Target Markets
+
+Sri Lanka & International Markets
+
+Website
+
+difronic.com
+
+Email
+
+difronic.developers@gmail.com
+
+GitHub
+
+Difronic-Pvt-Ltd
 
 Our Vision
 
-<p align="center">
-  <strong><em>"We are what we repeatedly do. Excellence, then, is not an act, but a habit."</em></strong>
-</p>
+<p align="center">   <strong><em>"We are what we repeatedly do. Excellence, then, is not an act, but a habit."</em></strong> </p>
 
 Our vision is guided by the belief that excellence is developed through consistent effort, responsible decisions, continuous learning, and attention to detail.
 
 At Difronic, we aim to make excellence a part of our everyday engineering and business practices.
 
-<p align="right">
-  <a href="docs/vision-and-mission.md">Explore Our Vision &amp; Mission →</a>
-</p>
+<p align="right">   <a href="../docs/vision-and-mission.md">Explore Our Vision &amp; Mission →</a> </p>
 
 Our Mission
 
 To develop reliable, innovative, and meaningful software solutions that help businesses solve problems, improve digital experiences, and achieve their goals through technology.
 
-What We Do
+Our Services
 
 We provide software development services across seven key areas.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Web Application Development</h3>
-      Building modern, responsive, and scalable web applications that support business requirements.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Mobile Application Development</h3>
-      Developing mobile applications designed around user needs and business objectives.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Custom Software Development</h3>
-      Creating tailored software solutions for specific business requirements and workflows.
-    </td>
-    <td width="50%" valign="top">
-      <h3>UI/UX Design</h3>
-      Designing intuitive, accessible, and user-focused digital experiences.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>API &amp; Backend Development</h3>
-      Building backend systems, APIs, application services, and integrations.
-    </td>
-    <td width="50%" valign="top">
-      <h3>E-commerce Development</h3>
-      Developing digital commerce solutions for online business operations.
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>Cloud Solutions</h3>
-      Developing and supporting cloud-based applications and solutions according to project requirements.
-    </td>
-  </tr>
-</table>
+<table>   <tr>     <td width="50%" valign="top">       <h3>01. Web Application Development</h3>       Modern, responsive, and scalable web applications designed around business requirements.     </td>     <td width="50%" valign="top">       <h3>02. Mobile Application Development</h3>       Mobile applications designed around user needs and business objectives.     </td>   </tr>   <tr>     <td width="50%" valign="top">       <h3>03. Custom Software Development</h3>       Tailored software solutions for specific business requirements and workflows.     </td>     <td width="50%" valign="top">       <h3>04. UI/UX Design</h3>       Intuitive, accessible, and user-focused digital experiences.     </td>   </tr>   <tr>     <td width="50%" valign="top">       <h3>05. API &amp; Backend Development</h3>       Backend systems, APIs, application services, and integrations.     </td>     <td width="50%" valign="top">       <h3>06. E-commerce Development</h3>       Digital commerce solutions for online business operations.     </td>   </tr>   <tr>     <td colspan="2" valign="top">       <h3>07. Cloud Solutions</h3>       Cloud-based applications and solutions developed according to project requirements.     </td>   </tr> </table>
 
-<p align="right">
-  <a href="docs/services.md">Explore All Services →</a>
-</p>
-
-How We Work
-
-We follow a structured approach to understand requirements, develop solutions, and continuously improve software quality.
-
-<table>
-  <tr>
-    <td align="center" width="16%">
-      <h3>01</h3>
-      <strong>Understand</strong>
-      <br />
-      <sub>Business goals and requirements</sub>
-    </td>
-    <td align="center" width="16%">
-      <h3>02</h3>
-      <strong>Plan</strong>
-      <br />
-      <sub>Scope and technical direction</sub>
-    </td>
-    <td align="center" width="16%">
-      <h3>03</h3>
-      <strong>Design</strong>
-      <br />
-      <sub>User-focused experiences</sub>
-    </td>
-    <td align="center" width="16%">
-      <h3>04</h3>
-      <strong>Develop</strong>
-      <br />
-      <sub>Reliable software solutions</sub>
-    </td>
-    <td align="center" width="16%">
-      <h3>05</h3>
-      <strong>Test</strong>
-      <br />
-      <sub>Quality and functionality</sub>
-    </td>
-    <td align="center" width="16%">
-      <h3>06</h3>
-      <strong>Improve</strong>
-      <br />
-      <sub>Continuous enhancement</sub>
-    </td>
-  </tr>
-</table>
+<p align="right">   <a href="../docs/services.md">Explore All Services →</a> </p>
 
 Our Core Values
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Excellence</strong>
-      <br />
-      <sub>Maintaining high standards in everything we do.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Consistency</strong>
-      <br />
-      <sub>Building quality through discipline and continuous effort.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Innovation</strong>
-      <br />
-      <sub>Exploring better ways to solve problems.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Collaboration</strong>
-      <br />
-      <sub>Working together to achieve meaningful outcomes.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <strong>Responsibility</strong>
-      <br />
-      <sub>Taking ownership of our work and commitments.</sub>
-    </td>
-  </tr>
-</table>
+<table>   <tr>     <td width="50%" valign="top">       <h3>Excellence</h3>       Maintaining high standards in everything we do.     </td>     <td width="50%" valign="top">       <h3>Consistency</h3>       Building quality through discipline and continuous effort.     </td>   </tr>   <tr>     <td width="50%" valign="top">       <h3>Innovation</h3>       Exploring better ways to solve problems.     </td>     <td width="50%" valign="top">       <h3>Collaboration</h3>       Working together to achieve meaningful outcomes.     </td>   </tr>   <tr>     <td colspan="2" valign="top">       <h3>Responsibility</h3>       Taking ownership of our work and commitments.     </td>   </tr> </table>
 
 Company Documentation
 
-Our documentation provides further information about our company, services, and engineering practices.
+Explore our company profile and engineering documentation.
 
-Documentation
+Document
 
 Description
 
 Company Profile
 
-Our company overview, business model, and values.
+Company overview, business model, services, and values.
 
 Vision & Mission
 
@@ -235,7 +116,7 @@ Our software quality and engineering principles.
 
 Development Workflow
 
-Our approach to planning, developing, testing, and delivering software.
+Our approach to planning and delivering software projects.
 
 Contribution Guidelines
 
@@ -245,14 +126,6 @@ Let's Build Something Meaningful
 
 We welcome opportunities to connect with businesses, developers, collaborators, and technology communities.
 
-<p align="center">   <a href="https://difronic.com">     <strong>VISIT OUR WEBSITE</strong>   </a>   &nbsp; · &nbsp;   <a href="mailto:difronic.developers@gmail.com">     <strong>GET IN TOUCH</strong>   </a> </p>
+<p align="center">   <a href="https://difronic.com">     <img src="https://img.shields.io/badge/VISIT-OUR_WEBSITE-5147D9?style=for-the-badge" alt="Visit Our Website" />   </a>   &nbsp;   <a href="mailto:difronic.developers@gmail.com">     <img src="https://img.shields.io/badge/GET-IN_TOUCH-171827?style=for-the-badge" alt="Get in Touch" />   </a> </p>
 
-<p align="center">   <a href="https://github.com/Difronic-Pvt-Ltd">     <img src="https://img.shields.io/badge/GitHub-Difronic--Pvt--Ltd-171827?style=for-the-badge&logo=github&logoColor=white" alt="Difronic GitHub" />   </a> </p>
-
-<p align="center">
-  <strong>DIFRONIC</strong>
-  <br />
-  Engineering Tomorrow's Digital Experiences.
-  <br /><br />
-  <em>Our Commitment to Excellence.</em>
-</p>
+<p align="center">   <strong>DIFRONIC</strong>   <br />   Engineering Tomorrow's Digital Experiences.   <br /><br />   <em>Our Commitment to Excellence.</em> </p>
