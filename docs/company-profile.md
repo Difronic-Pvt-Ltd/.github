@@ -43,11 +43,11 @@ We aim to support Sri Lankan businesses and organizations by providing software 
 
 We also target international businesses and clients, offering software development services with a focus on quality, communication, collaboration, and dependable delivery.
 
-## 5. Vision
+## 5. Our Vision
 
 > We are what we repeatedly do. Excellence, then, is not an act, but a habit.
 
-We believe excellence is achieved through consistent effort, discipline, attention to detail, and continuous improvement.
+This vision represents the foundation of Difronic's commitment to consistent performance, professional growth, engineering quality, and continuous improvement.
 
 ## 6. Mission
 
