@@ -60,3 +60,7 @@ We believe every project provides opportunities to learn, improve, and develop b
 Our vision and mission guide how we approach our projects, engineering practices, business relationships, and future growth.
 
 **DIFRONIC — Our Commitment to Excellence.**
+
+---
+
+*Engineering Tomorrow's Digital Experiences.*
